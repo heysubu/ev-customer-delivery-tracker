@@ -13,7 +13,7 @@ This system helps salespeople efficiently manage customer information and vehicl
 - **Charger Allocation**: Automatically assign appropriate chargers based on vehicle/customer needs
 - **Delivery Summary**: Generate concise summaries for vehicle delivery preparation
 
-  <img width="912" height="304" alt="image" src="./screenshots/Fig1_Vehicle_Customer_Tracker_Excel_Templat.png" />
+  <img width="912" height="304" alt="image" src="https://github.com/user-attachments/assets/2547b3a3-ef18-4e03-8341-2ed870c1fad9" />
 
 
 ## 📸 View & Play with the File
@@ -185,7 +185,3 @@ This project is available under the MIT License - feel free to use and modify fo
 **⭐ If you find this useful, please star this repository!**
 
 **💬 Have questions? Open an issue, and I'll respond promptly.**
-
-
-
-<img width="912" height="304" alt="Fig1_Vehicle_Customer_Tracker_Excel_Templat" src="https://github.com/user-attachments/assets/2547b3a3-ef18-4e03-8341-2ed870c1fad9" />
